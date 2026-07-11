@@ -1,0 +1,8 @@
+# Secrets: never commit
+.env
+.tokens.json
+auth.txt
+
+# Local data
+recipients.csv
+email.html
